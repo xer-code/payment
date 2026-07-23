@@ -1,0 +1,78 @@
+{
+    "general": {
+        "site_title": "ApexBank",
+        "currency": "USD",
+        "currency_symbol": "$",
+        "timezone": "GMT",
+        "base_color": "#10b981",
+        "secondary_color": "#070a11",
+        "per_page": "15",
+        "currency_format": "both",
+        "account_prefix": "APEX",
+        "account_length": "10",
+        "otp_expiration": "120",
+        "idle_time": "15"
+    },
+    "config": {
+        "force_ssl": "on",
+        "otp_email": "on",
+        "auto_logout": "on",
+        "fraud_prevention": "on",
+        "email_notifications": "on",
+        "branch_reg": "on",
+        "secure_password": "on",
+        "kyc_verification": "on",
+        "system_referral": "on",
+        "fdr_module": "on",
+        "dps_module": "on",
+        "loan_module": "on",
+        "otp_sms": "off",
+        "maintenance_mode": "off",
+        "sms_notifications": "off",
+        "online_reg": "off"
+    },
+    "social": {
+        "google_client_id": "google-client-id-apex-bank.apps.googleusercontent.com",
+        "google_client_secret": "GOCSPX-mocksecret12345",
+        "facebook_app_id": "",
+        "facebook_app_secret": "",
+        "linkedin_client_id": "",
+        "linkedin_client_secret": "",
+        "google_status": "off",
+        "facebook_status": "off",
+        "linkedin_status": "off"
+    },
+    "kyc_form": {
+        "field_1_name": "Full Name",
+        "field_1_type": "text",
+        "field_1_required": "on",
+        "field_2_name": "Date of Birth",
+        "field_2_type": "date",
+        "field_2_required": "on",
+        "field_3_name": "Residential Address",
+        "field_3_type": "textarea",
+        "field_3_required": "on",
+        "field_4_name": "Identification Number",
+        "field_4_type": "text",
+        "field_4_required": "on",
+        "field_5_name": "ID Document Upload",
+        "field_5_type": "file",
+        "field_5_required": "on"
+    },
+    "referral_config": {
+        "commission_count": "3",
+        "levels_count": "3",
+        "level_1_percent": "5",
+        "level_2_percent": "3",
+        "level_3_percent": "1"
+    },
+    "virtual_cards": {
+        "virtual_cards_enabled": "on",
+        "default_monthly_limit": "5000",
+        "max_cards_per_user": "3",
+        "issue_fee": "5",
+        "supported_networks": "Visa,Mastercard,Verve",
+        "allow_freeze": "on",
+        "require_kyc": "on"
+    }
+}
